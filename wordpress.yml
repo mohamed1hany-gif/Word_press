@@ -1,0 +1,8 @@
+---
+- hosts: local
+  become: yes
+  roles:
+    - setup_machine
+    - install_mysql
+    - install_wordpress
+
